@@ -1,6 +1,6 @@
 # Banking-Product-Recommendation-Analysis
 
-SQL Server and Power BI analysis of customer interaction logs (400,000 records across 84,375 users, Jan to Mar 2023) using weighted SQL scoring and window functions to rank banking offers without machine learning.
+SQL Server and Power BI analysis of customer interaction logs (400,000 records across 84,375 users, Jan to Mar 2023) using weighted SQL scoring and window functions to rank banking offers.
 
 ## Overview
 This project focuses on analyzing customer interaction logs to rank and recommend personalized banking solutions. By transforming raw behavioral data into a weighted scoring system in SQL Server and visualizing conversion patterns in Power BI, the project identifies relevant products for customers based on their interaction history, time/screen context, and segment profile.
